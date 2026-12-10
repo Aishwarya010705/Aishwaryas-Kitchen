@@ -1,0 +1,7 @@
+target/
+data/
+.env
+*.log
+
+backend/target/
+backend/data/
